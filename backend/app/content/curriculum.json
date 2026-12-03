@@ -1,0 +1,803 @@
+{
+  "worlds": [
+    {
+      "slug": "arithmetic",
+      "order": 1,
+      "title": "Арифметика аралы",
+      "description": "Сандармен жұмыс істеп, төрт амалды меңгер.",
+      "image": "/images/worlds/arithmetic.webp",
+      "topics": [
+        "Бүтін сандар",
+        "Қосу және азайту",
+        "Көбейту және бөлу",
+        "Амалдардың орындалу реті"
+      ]
+    },
+    {
+      "slug": "fractions",
+      "order": 2,
+      "title": "Бөлшектер үңгірі",
+      "description": "Бөлшектерді қысқарт, салыстыр, қос және азайт.",
+      "image": "/images/worlds/fractions.webp",
+      "topics": [
+        "Бөлшектерді қысқарту",
+        "Бөлшектерді салыстыру",
+        "Қосу және азайту"
+      ]
+    },
+    {
+      "slug": "equations",
+      "order": 3,
+      "title": "Теңдеулер қамалы",
+      "description": "Белгісіз шаманы тауып, қамалдың қақпасын аш.",
+      "image": "/images/worlds/equations.webp",
+      "topics": [
+        "Қарапайым теңдеулер",
+        "Белгісіз шаманы табу"
+      ]
+    },
+    {
+      "slug": "geometry",
+      "order": 4,
+      "title": "Геометрия мұнарасы",
+      "description": "Фигуралар, бұрыштар, периметр және аудан.",
+      "image": "/images/worlds/geometry.webp",
+      "topics": [
+        "Геометриялық фигуралар",
+        "Бұрыштар",
+        "Периметр",
+        "Аудан"
+      ]
+    }
+  ],
+  "lessons": [
+    {
+      "id": "arithmetic-1",
+      "world": "arithmetic",
+      "order": 1,
+      "title": "Қосу және азайту",
+      "description": "Бүтін сандарды қосу және азайту",
+      "difficulty": 1
+    },
+    {
+      "id": "arithmetic-2",
+      "world": "arithmetic",
+      "order": 2,
+      "title": "Көбейту, бөлу, амалдар реті",
+      "description": "Көбейту кестесі және амалдардың орындалу реті",
+      "difficulty": 1
+    },
+    {
+      "id": "fractions-1",
+      "world": "fractions",
+      "order": 1,
+      "title": "Қысқарту және салыстыру",
+      "description": "Бөлшекті қысқарту, бөлшектерді салыстыру",
+      "difficulty": 2
+    },
+    {
+      "id": "fractions-2",
+      "world": "fractions",
+      "order": 2,
+      "title": "Бөлшектерді қосу және азайту",
+      "description": "Бөлімдері бірдей және әртүрлі бөлшектер",
+      "difficulty": 2
+    },
+    {
+      "id": "equations-1",
+      "world": "equations",
+      "order": 1,
+      "title": "Қарапайым теңдеулер",
+      "description": "Бір амалмен шешілетін теңдеулер",
+      "difficulty": 2
+    },
+    {
+      "id": "equations-2",
+      "world": "equations",
+      "order": 2,
+      "title": "Белгісіз шаманы табу",
+      "description": "Екі қадаммен шешілетін теңдеулер мен есептер",
+      "difficulty": 3
+    },
+    {
+      "id": "geometry-1",
+      "world": "geometry",
+      "order": 1,
+      "title": "Фигуралар мен бұрыштар",
+      "description": "Көпбұрыштар, бұрыш түрлері, үшбұрыш бұрыштары",
+      "difficulty": 2
+    },
+    {
+      "id": "geometry-2",
+      "world": "geometry",
+      "order": 2,
+      "title": "Периметр және аудан",
+      "description": "Шаршы мен тіктөртбұрыштың периметрі мен ауданы",
+      "difficulty": 3
+    }
+  ],
+  "questions": [
+    {
+      "id": "ar1-1",
+      "lesson": "arithmetic-1",
+      "text": "$48 + 27 = ?$",
+      "options": [
+        "$65$",
+        "$75$",
+        "$73$",
+        "$85$"
+      ],
+      "correct": 1,
+      "explanation": [
+        "$48 + 20 = 68$",
+        "$68 + 7 = 75$"
+      ]
+    },
+    {
+      "id": "ar1-2",
+      "lesson": "arithmetic-1",
+      "text": "$125 - 38 = ?$",
+      "options": [
+        "$87$",
+        "$97$",
+        "$83$",
+        "$77$"
+      ],
+      "correct": 0,
+      "explanation": [
+        "$125 - 30 = 95$",
+        "$95 - 8 = 87$"
+      ]
+    },
+    {
+      "id": "ar1-3",
+      "lesson": "arithmetic-1",
+      "text": "$-6 + 10 = ?$",
+      "options": [
+        "$-16$",
+        "$-4$",
+        "$4$",
+        "$16$"
+      ],
+      "correct": 2,
+      "explanation": [
+        "Таңбалары әртүрлі: модульдерін азайтамыз, $10 - 6 = 4$",
+        "Модулі үлкен сан (10) оң, сондықтан жауап оң: 4"
+      ]
+    },
+    {
+      "id": "ar1-4",
+      "lesson": "arithmetic-1",
+      "text": "$356 + 144 = ?$",
+      "options": [
+        "$490$",
+        "$410$",
+        "$510$",
+        "$500$"
+      ],
+      "correct": 3,
+      "explanation": [
+        "Бірліктер: $6 + 4 = 10$ — 0 жазамыз, 1 есте",
+        "Ондықтар: $5 + 4 + 1 = 10$ — 0 жазамыз, 1 есте",
+        "Жүздіктер: $3 + 1 + 1 = 5$, жауабы $500$"
+      ]
+    },
+    {
+      "id": "ar1-5",
+      "lesson": "arithmetic-1",
+      "text": "$-8 - 5 = ?$",
+      "options": [
+        "$-3$",
+        "$-13$",
+        "$3$",
+        "$13$"
+      ],
+      "correct": 1,
+      "explanation": [
+        "Теріс саннан азайту — сан осінде солға жылжу",
+        "$-8 - 5 = -13$"
+      ]
+    },
+    {
+      "id": "ar2-1",
+      "lesson": "arithmetic-2",
+      "text": "$7 \\times 8 = ?$",
+      "options": [
+        "$54$",
+        "$64$",
+        "$56$",
+        "$48$"
+      ],
+      "correct": 2,
+      "explanation": [
+        "Көбейту кестесі: $7 \\times 8 = 56$"
+      ]
+    },
+    {
+      "id": "ar2-2",
+      "lesson": "arithmetic-2",
+      "text": "$72 : 9 = ?$",
+      "options": [
+        "$7$",
+        "$8$",
+        "$9$",
+        "$6$"
+      ],
+      "correct": 1,
+      "explanation": [
+        "$9 \\times 8 = 72$",
+        "Сондықтан $72 : 9 = 8$"
+      ]
+    },
+    {
+      "id": "ar2-3",
+      "lesson": "arithmetic-2",
+      "text": "$6 + 4 \\times 3 = ?$",
+      "options": [
+        "$30$",
+        "$18$",
+        "$12$",
+        "$24$"
+      ],
+      "correct": 1,
+      "explanation": [
+        "Алдымен көбейту: $4 \\times 3 = 12$",
+        "Сосын қосу: $6 + 12 = 18$"
+      ]
+    },
+    {
+      "id": "ar2-4",
+      "lesson": "arithmetic-2",
+      "text": "$(15 - 5) \\times 3 = ?$",
+      "options": [
+        "$0$",
+        "$45$",
+        "$20$",
+        "$30$"
+      ],
+      "correct": 3,
+      "explanation": [
+        "Алдымен жақша: $15 - 5 = 10$",
+        "$10 \\times 3 = 30$"
+      ]
+    },
+    {
+      "id": "ar2-5",
+      "lesson": "arithmetic-2",
+      "text": "$48 : 6 + 2 \\times 5 = ?$",
+      "options": [
+        "$18$",
+        "$50$",
+        "$14$",
+        "$90$"
+      ],
+      "correct": 0,
+      "explanation": [
+        "Бөлу мен көбейту алдымен: $48 : 6 = 8$, $2 \\times 5 = 10$",
+        "Сосын қосу: $8 + 10 = 18$"
+      ]
+    },
+    {
+      "id": "fr1-1",
+      "lesson": "fractions-1",
+      "text": "$\\frac{6}{8}$ бөлшегін қысқарт.",
+      "options": [
+        "$\\frac{3}{4}$",
+        "$\\frac{2}{3}$",
+        "$\\frac{1}{2}$",
+        "$\\frac{3}{5}$"
+      ],
+      "correct": 0,
+      "explanation": [
+        "Алымы мен бөлімін 2-ге бөлеміз",
+        "$6 : 2 = 3$, $8 : 2 = 4$, жауабы $\\frac{3}{4}$"
+      ]
+    },
+    {
+      "id": "fr1-2",
+      "lesson": "fractions-1",
+      "text": "Қайсысы ең үлкен?",
+      "options": [
+        "$\\frac{1}{2}$",
+        "$\\frac{3}{4}$",
+        "$\\frac{2}{5}$",
+        "$\\frac{1}{3}$"
+      ],
+      "correct": 1,
+      "explanation": [
+        "Ондық бөлшекке айналдырамыз",
+        "$0{,}5;\\ 0{,}75;\\ 0{,}4;\\ 0{,}33\\ldots$",
+        "Ең үлкені — $\\frac{3}{4}$"
+      ]
+    },
+    {
+      "id": "fr1-3",
+      "lesson": "fractions-1",
+      "text": "$\\frac{10}{15}$ бөлшегін қысқарт.",
+      "options": [
+        "$\\frac{1}{3}$",
+        "$\\frac{5}{3}$",
+        "$\\frac{2}{3}$",
+        "$\\frac{3}{5}$"
+      ],
+      "correct": 2,
+      "explanation": [
+        "$10$ мен $15$-тің ортақ бөлгіші — $5$",
+        "$10 : 5 = 2$, $15 : 5 = 3$, жауабы $\\frac{2}{3}$"
+      ]
+    },
+    {
+      "id": "fr1-4",
+      "lesson": "fractions-1",
+      "text": "Қайсысы ең кіші?",
+      "options": [
+        "$\\frac{1}{2}$",
+        "$\\frac{2}{3}$",
+        "$\\frac{3}{5}$",
+        "$\\frac{1}{4}$"
+      ],
+      "correct": 3,
+      "explanation": [
+        "Алымы 1 бөлшектерде бөлім үлкен болса, бөлшек кіші",
+        "$\\frac{1}{4} = 0{,}25$ — қалғандары $0{,}5$-тен кем емес"
+      ]
+    },
+    {
+      "id": "fr1-5",
+      "lesson": "fractions-1",
+      "text": "$\\frac{3}{5}$ ☐ $\\frac{4}{7}$ — қай белгі қойылады?",
+      "options": [
+        "$>$",
+        "$<$",
+        "$=$",
+        "Салыстыруға болмайды"
+      ],
+      "correct": 0,
+      "explanation": [
+        "Айқыш көбейтеміз: $3 \\cdot 7 = 21$ және $4 \\cdot 5 = 20$",
+        "$21 > 20$, сондықтан $\\frac{3}{5} > \\frac{4}{7}$"
+      ]
+    },
+    {
+      "id": "fr2-1",
+      "lesson": "fractions-2",
+      "text": "$\\frac{2}{7} + \\frac{3}{7} = ?$",
+      "options": [
+        "$\\frac{5}{14}$",
+        "$\\frac{6}{7}$",
+        "$\\frac{5}{7}$",
+        "$\\frac{1}{7}$"
+      ],
+      "correct": 2,
+      "explanation": [
+        "Бөлімдері бірдей: алымдарын қосамыз",
+        "$2 + 3 = 5$, жауабы $\\frac{5}{7}$"
+      ]
+    },
+    {
+      "id": "fr2-2",
+      "lesson": "fractions-2",
+      "text": "$\\frac{5}{9} - \\frac{2}{9} = ?$",
+      "options": [
+        "$\\frac{1}{3}$",
+        "$\\frac{7}{9}$",
+        "$\\frac{3}{18}$",
+        "$\\frac{2}{9}$"
+      ],
+      "correct": 0,
+      "explanation": [
+        "Алымдарын азайтамыз: $5 - 2 = 3$, яғни $\\frac{3}{9}$",
+        "$\\frac{3}{9}$ қысқартылады: $\\frac{1}{3}$"
+      ]
+    },
+    {
+      "id": "fr2-3",
+      "lesson": "fractions-2",
+      "text": "$\\frac{1}{2} + \\frac{1}{4} = ?$",
+      "options": [
+        "$\\frac{2}{6}$",
+        "$\\frac{1}{4}$",
+        "$\\frac{2}{4}$",
+        "$\\frac{3}{4}$"
+      ],
+      "correct": 3,
+      "explanation": [
+        "Ортақ бөлім 4: $\\frac{1}{2} = \\frac{2}{4}$",
+        "$\\frac{2}{4} + \\frac{1}{4} = \\frac{3}{4}$"
+      ]
+    },
+    {
+      "id": "fr2-4",
+      "lesson": "fractions-2",
+      "text": "$\\frac{2}{3} - \\frac{1}{6} = ?$",
+      "options": [
+        "$\\frac{1}{3}$",
+        "$\\frac{1}{2}$",
+        "$\\frac{1}{6}$",
+        "$\\frac{1}{9}$"
+      ],
+      "correct": 1,
+      "explanation": [
+        "Ортақ бөлім 6: $\\frac{2}{3} = \\frac{4}{6}$",
+        "$\\frac{4}{6} - \\frac{1}{6} = \\frac{3}{6} = \\frac{1}{2}$"
+      ]
+    },
+    {
+      "id": "fr2-5",
+      "lesson": "fractions-2",
+      "text": "$1 - \\frac{3}{8} = ?$",
+      "options": [
+        "$\\frac{3}{8}$",
+        "$\\frac{2}{8}$",
+        "$\\frac{5}{8}$",
+        "$\\frac{7}{8}$"
+      ],
+      "correct": 2,
+      "explanation": [
+        "$1 = \\frac{8}{8}$",
+        "$\\frac{8}{8} - \\frac{3}{8} = \\frac{5}{8}$"
+      ]
+    },
+    {
+      "id": "eq1-1",
+      "lesson": "equations-1",
+      "text": "$x + 9 = 15$. $x = ?$",
+      "options": [
+        "$24$",
+        "$6$",
+        "$7$",
+        "$5$"
+      ],
+      "correct": 1,
+      "explanation": [
+        "$x = 15 - 9$",
+        "$x = 6$"
+      ]
+    },
+    {
+      "id": "eq1-2",
+      "lesson": "equations-1",
+      "text": "$x - 7 = 12$. $x = ?$",
+      "options": [
+        "$5$",
+        "$18$",
+        "$19$",
+        "$84$"
+      ],
+      "correct": 2,
+      "explanation": [
+        "$x = 12 + 7$",
+        "$x = 19$"
+      ]
+    },
+    {
+      "id": "eq1-3",
+      "lesson": "equations-1",
+      "text": "$4x = 28$. $x = ?$",
+      "options": [
+        "$24$",
+        "$32$",
+        "$6$",
+        "$7$"
+      ],
+      "correct": 3,
+      "explanation": [
+        "$x = 28 : 4$",
+        "$x = 7$"
+      ]
+    },
+    {
+      "id": "eq1-4",
+      "lesson": "equations-1",
+      "text": "$x : 5 = 6$. $x = ?$",
+      "options": [
+        "$30$",
+        "$11$",
+        "$1$",
+        "$25$"
+      ],
+      "correct": 0,
+      "explanation": [
+        "$x = 6 \\times 5$",
+        "$x = 30$"
+      ]
+    },
+    {
+      "id": "eq1-5",
+      "lesson": "equations-1",
+      "text": "$15 - x = 9$. $x = ?$",
+      "options": [
+        "$24$",
+        "$-6$",
+        "$6$",
+        "$5$"
+      ],
+      "correct": 2,
+      "explanation": [
+        "Белгісіз азайтқыш = азайғыш − айырма",
+        "$x = 15 - 9 = 6$"
+      ]
+    },
+    {
+      "id": "eq2-1",
+      "lesson": "equations-2",
+      "text": "$3x + 2 = 17$. $x = ?$",
+      "options": [
+        "$15$",
+        "$5$",
+        "$6$",
+        "$3$"
+      ],
+      "correct": 1,
+      "explanation": [
+        "$3x = 17 - 2 = 15$",
+        "$x = 15 : 3 = 5$"
+      ]
+    },
+    {
+      "id": "eq2-2",
+      "lesson": "equations-2",
+      "text": "$2x - 4 = 10$. $x = ?$",
+      "options": [
+        "$3$",
+        "$12$",
+        "$7$",
+        "$14$"
+      ],
+      "correct": 2,
+      "explanation": [
+        "$2x = 10 + 4 = 14$",
+        "$x = 14 : 2 = 7$"
+      ]
+    },
+    {
+      "id": "eq2-3",
+      "lesson": "equations-2",
+      "text": "$5x + x = 42$. $x = ?$",
+      "options": [
+        "$7$",
+        "$6$",
+        "$8$",
+        "$36$"
+      ],
+      "correct": 0,
+      "explanation": [
+        "Ұқсас мүшелерді біріктіреміз: $5x + x = 6x$",
+        "$6x = 42$, $x = 7$"
+      ]
+    },
+    {
+      "id": "eq2-4",
+      "lesson": "equations-2",
+      "text": "$\\frac{x}{3} + 4 = 9$. $x = ?$",
+      "options": [
+        "$39$",
+        "$13$",
+        "$3$",
+        "$15$"
+      ],
+      "correct": 3,
+      "explanation": [
+        "$\\frac{x}{3} = 9 - 4 = 5$",
+        "$x = 5 \\times 3 = 15$"
+      ]
+    },
+    {
+      "id": "eq2-5",
+      "lesson": "equations-2",
+      "text": "Ойлаған санымды 4-ке көбейтіп, 6-ны қостым — 30 шықты. Қай санды ойладым?",
+      "options": [
+        "$6$",
+        "$9$",
+        "$24$",
+        "$7$"
+      ],
+      "correct": 0,
+      "explanation": [
+        "Теңдеу құрамыз: $4x + 6 = 30$",
+        "$4x = 24$",
+        "$x = 6$"
+      ]
+    },
+    {
+      "id": "ge1-1",
+      "lesson": "geometry-1",
+      "text": "Тік бұрыш неше градус?",
+      "options": [
+        "45°",
+        "90°",
+        "180°",
+        "60°"
+      ],
+      "correct": 1,
+      "explanation": [
+        "Тік бұрыш — 90°"
+      ]
+    },
+    {
+      "id": "ge1-2",
+      "lesson": "geometry-1",
+      "text": "Үшбұрыш бұрыштарының қосындысы неге тең?",
+      "options": [
+        "90°",
+        "360°",
+        "180°",
+        "270°"
+      ],
+      "correct": 2,
+      "explanation": [
+        "Кез келген үшбұрышта бұрыштардың қосындысы 180°"
+      ]
+    },
+    {
+      "id": "ge1-3",
+      "lesson": "geometry-1",
+      "text": "Үшбұрыштың екі бұрышы 50° және 60°. Үшінші бұрышы қандай?",
+      "options": [
+        "80°",
+        "110°",
+        "90°",
+        "70°"
+      ],
+      "correct": 3,
+      "explanation": [
+        "$50° + 60° = 110°$",
+        "$180° - 110° = 70°$"
+      ]
+    },
+    {
+      "id": "ge1-4",
+      "lesson": "geometry-1",
+      "text": "Сүйір бұрыш дегеніміз —",
+      "options": [
+        "90°-тан кіші бұрыш",
+        "90°-қа тең бұрыш",
+        "90° пен 180° аралығындағы бұрыш",
+        "180°-қа тең бұрыш"
+      ],
+      "correct": 0,
+      "explanation": [
+        "Сүйір бұрыш 0°-тан үлкен, 90°-тан кіші",
+        "90° — тік, 90°…180° — доғал, 180° — жазыңқы бұрыш"
+      ]
+    },
+    {
+      "id": "ge1-5",
+      "lesson": "geometry-1",
+      "text": "Алтыбұрыштың неше қабырғасы бар?",
+      "options": [
+        "$5$",
+        "$7$",
+        "$6$",
+        "$8$"
+      ],
+      "correct": 2,
+      "explanation": [
+        "Көпбұрыштың атауы бұрыш санын көрсетеді",
+        "Алтыбұрыштың 6 бұрышы және 6 қабырғасы бар"
+      ]
+    },
+    {
+      "id": "ge2-1",
+      "lesson": "geometry-2",
+      "text": "Қабырғасы 5 см шаршының периметрі қандай?",
+      "options": [
+        "10 см",
+        "25 см",
+        "20 см",
+        "15 см"
+      ],
+      "correct": 2,
+      "explanation": [
+        "$P = 4 \\cdot a$",
+        "$P = 4 \\cdot 5 = 20$ см"
+      ]
+    },
+    {
+      "id": "ge2-2",
+      "lesson": "geometry-2",
+      "text": "Ұзындығы 8 см, ені 3 см тіктөртбұрыштың ауданы қандай?",
+      "options": [
+        "11 см²",
+        "22 см²",
+        "16 см²",
+        "24 см²"
+      ],
+      "correct": 3,
+      "explanation": [
+        "$S = a \\cdot b$",
+        "$S = 8 \\cdot 3 = 24$ см²"
+      ]
+    },
+    {
+      "id": "ge2-3",
+      "lesson": "geometry-2",
+      "text": "Шаршының периметрі 24 см. Қабырғасы қандай?",
+      "options": [
+        "4 см",
+        "8 см",
+        "12 см",
+        "6 см"
+      ],
+      "correct": 3,
+      "explanation": [
+        "$a = P : 4$",
+        "$a = 24 : 4 = 6$ см"
+      ]
+    },
+    {
+      "id": "ge2-4",
+      "lesson": "geometry-2",
+      "text": "Ұзындығы 7 см, ені 4 см тіктөртбұрыштың периметрі қандай?",
+      "options": [
+        "11 см",
+        "22 см",
+        "28 см",
+        "18 см"
+      ],
+      "correct": 1,
+      "explanation": [
+        "$P = 2 \\cdot (a + b)$",
+        "$P = 2 \\cdot (7 + 4) = 22$ см"
+      ]
+    },
+    {
+      "id": "ge2-5",
+      "lesson": "geometry-2",
+      "text": "Қабырғасы 6 см шаршының ауданы қандай?",
+      "options": [
+        "24 см²",
+        "36 см²",
+        "12 см²",
+        "30 см²"
+      ],
+      "correct": 1,
+      "explanation": [
+        "$S = a \\cdot a$",
+        "$S = 6 \\cdot 6 = 36$ см²"
+      ]
+    }
+  ],
+  "achievements": [
+    {
+      "id": "first_step",
+      "title": "Бірінші қадам",
+      "description": "Алғашқы сабақты сәтті аяқта",
+      "icon": "/images/achievements/medal-bronze.webp",
+      "condition": "lessons_completed",
+      "value": 1
+    },
+    {
+      "id": "quick_mind",
+      "title": "Жылдам ойлау",
+      "description": "Бір миссияда бес дұрыс жауапты қатарынан бер",
+      "icon": "/images/achievements/medal-silver.webp",
+      "condition": "correct_streak",
+      "value": 5
+    },
+    {
+      "id": "explorer",
+      "title": "Математика зерттеушісі",
+      "description": "Бірінші әлемді толық аяқта",
+      "icon": "/images/achievements/medal-gold.webp",
+      "condition": "worlds_completed",
+      "value": 1
+    },
+    {
+      "id": "xp_collector",
+      "title": "Кристалл жинаушы",
+      "description": "200 XP жина",
+      "icon": "/images/achievements/gem-purple.webp",
+      "condition": "total_xp",
+      "value": 200
+    },
+    {
+      "id": "master",
+      "title": "Математика шебері",
+      "description": "Барлық төрт әлемді аяқта",
+      "icon": "/images/achievements/trophy.webp",
+      "condition": "worlds_completed",
+      "value": 4
+    }
+  ]
+}
