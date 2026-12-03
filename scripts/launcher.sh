@@ -44,7 +44,7 @@ has()  { command -v "$1" >/dev/null 2>&1; }
 
 OS="$(uname -s)"
 # Homebrew locations are not always on PATH in a double-clicked .command window
-for p in /opt/homebrew/bin /usr/local/bin "/Library/Frameworks/Python.framework/Versions/3.12/bin" "$HOME/.local/bin"; do
+for p in /opt/homebrew/bin /usr/local/bin "/Library/Frameworks/Python.framework/Versions/3.12/bin" "$HOME/.local/bin" "$HOME/.local/node/bin"; do
   [ -d "$p" ] && case ":$PATH:" in *":$p:"*) ;; *) PATH="$p:$PATH";; esac
 done
 export PATH
@@ -65,7 +65,8 @@ sha() { # hash of the given files (missing files ignored)
 # ---------- Python ----------
 find_python() {
   local c v
-  for c in python3.13 python3.12 python3.11 python3.10 python3 python; do
+  # 3.12/3.13 first: every backend package has ready-made wheels for them (no compiler needed)
+  for c in python3.12 python3.13 python3.11 python3.10 python3.14 python3 python; do
     has "$c" || continue
     v="$("$c" -c 'import sys, venv, sqlite3; print("%d.%d.%d" % sys.version_info[:3])' 2>/dev/null)" || continue
     if [ "${v%%.*}" -eq "$MIN_PY_MAJOR" ] && [ "$(echo "$v" | cut -d. -f2)" -ge "$MIN_PY_MINOR" ]; then
@@ -87,6 +88,7 @@ install_python() {
       info "Установка (macOS попросит пароль администратора)..."
       sudo installer -pkg "$pkg" -target / || die "Установка Python не удалась"
     fi
+    PATH="/Library/Frameworks/Python.framework/Versions/3.12/bin:/usr/local/bin:$PATH"; export PATH
   else
     if has apt-get; then sudo apt-get update && sudo apt-get install -y python3 python3-venv python3-pip || die "apt не смог установить Python"
     elif has dnf; then sudo dnf install -y python3 python3-pip || die "dnf не смог установить Python"
