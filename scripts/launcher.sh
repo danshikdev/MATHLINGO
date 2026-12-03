@@ -200,7 +200,7 @@ step "5/6 Frontend: пакеты (npm install)"
 H="$(sha "$FRONTEND/package.json" "$FRONTEND/package-lock.json")"
 if [ "$(cat "$FRONTEND/node_modules/.installed" 2>/dev/null)" != "$H" ]; then
   info "Устанавливаю npm-пакеты (Next.js, React, ...) — первый раз 1-3 минуты."
-  (cd "$FRONTEND" && npm install --no-audit --no-fund --loglevel=error) || die "npm install завершился с ошибкой (проверьте интернет)."
+  (cd "$FRONTEND" && npm install --no-audit --no-fund --loglevel=error --fetch-retries=5 --fetch-retry-mintimeout=20000 --fetch-retry-maxtimeout=120000 --fetch-timeout=300000) || die "npm install завершился с ошибкой (проверьте интернет)."
   sha "$FRONTEND/package.json" "$FRONTEND/package-lock.json" > "$FRONTEND/node_modules/.installed"; ok "npm-пакеты установлены."
 else ok "npm-пакеты уже установлены."; fi
 

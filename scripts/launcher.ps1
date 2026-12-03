@@ -272,7 +272,7 @@ $pkgStamp = Join-Path $nm '.installed'
 if (-not (Test-Path $pkgStamp) -or (Get-Content $pkgStamp -Raw).Trim() -ne $pkgHash) {
   Info 'Устанавливаю npm-пакеты (Next.js, React, ...) — первый раз 1-3 минуты.'
   Push-Location $Frontend
-  try { & npm install --no-audit --no-fund --loglevel=error } finally { Pop-Location }
+  try { & npm install --no-audit --no-fund --loglevel=error --fetch-retries=5 --fetch-retry-mintimeout=20000 --fetch-retry-maxtimeout=120000 --fetch-timeout=300000 } finally { Pop-Location }
   if ($LASTEXITCODE -ne 0) { Die 'npm install завершился с ошибкой (проверьте интернет).' }
   $pkgHash = File-Hash @((Join-Path $Frontend 'package.json'), (Join-Path $Frontend 'package-lock.json'))
   Set-Content -Path $pkgStamp -Value $pkgHash -Encoding ASCII
