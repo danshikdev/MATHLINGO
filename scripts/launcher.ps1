@@ -82,7 +82,7 @@ function Get-PythonVersion([string]$cmdLine) {
 
 function Find-Python {
   # Command lines as plain strings (avoids PowerShell flattening nested arrays)
-  $candidates = @('py -3.13', 'py -3.12', 'py -3.11', 'py -3.10', 'py -3', 'python', 'python3')
+  $candidates = @('py -3.12', 'py -3.13', 'py -3.11', 'py -3.10', 'py -3', 'python', 'python3')
   foreach ($c in $candidates) {
     $exe = ($c -split ' ')[0]
     if (-not (Has-Command $exe)) { continue }
